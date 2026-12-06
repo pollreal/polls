@@ -261,4 +261,4 @@ Every poll has a badge that updates by itself. Add `?for=N` to speak for candida
 While a poll is open its split is shown only to people who voted, so the badge says "voting"; the numbers appear when it closes.
 
 ---
-Updated 2026-12-05 12:06 UTC from https://pollreal.com/api/public/polls
+Updated 2026-12-06 12:03 UTC from https://pollreal.com/api/public/polls
